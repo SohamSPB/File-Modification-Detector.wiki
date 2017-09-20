@@ -23,8 +23,19 @@ Return to [main page](https://github.com/SohamSPB/File-Modification-Detector/wik
 ```
 
 ### Examples:
-  `filemoddetect /home/user/test`  
-    Creates md5checksums of each content in /home/user/test folder to current working directory.
+#### Standard Usage:
+1.  `filemoddetect /home/user/foo`  
+    Creates md5checksums of each content in /home/user/foo folder to current working directory.
 
-  `filemoddetect`  
-    Create md5checksums of each content current directory in current directory.
+1.  `filemoddetect`  
+    Create md5checksums of each content in current working directory.
+
+### Advanced functions
+1.  `filemoddetect /home/user/foo -e /home/user/foo/bar`
+    Creates md5checksums of each content in /home/user/foo folder to current working directory excluding content in /home/user/foo/bar.
+
+1.  `filemoddetect /home/user/foo -l`
+    Perform same standard function but this time no logfile is created.
+
+
+Return to [main page](https://github.com/SohamSPB/File-Modification-Detector/wiki)
