@@ -37,5 +37,6 @@ Return to [main page](https://github.com/SohamSPB/File-Modification-Detector/wik
 1.  `filemoddetect /home/user/foo -l`  
     Perform same basic operation but this time logging is disabled.
 
-
-Return to [main page](https://github.com/SohamSPB/File-Modification-Detector/wiki)
+Related Pages: 
+- [Main page](https://github.com/SohamSPB/File-Modification-Detector/wiki)
+  - [TODO](https://github.com/SohamSPB/File-Modification-Detector/wiki/TODO)
