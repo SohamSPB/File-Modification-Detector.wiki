@@ -28,3 +28,7 @@
 1. comparison of last two md5sums
 	1. shows modified files
 	1. deleted/new files
+
+Related Pages: 
+- [Syntax](https://github.com/SohamSPB/File-Modification-Detector/wiki/Syntax)
+- [TODO](https://github.com/SohamSPB/File-Modification-Detector/wiki/TODO)
