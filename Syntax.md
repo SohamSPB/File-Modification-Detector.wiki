@@ -23,7 +23,7 @@ Return to [main page](https://github.com/SohamSPB/File-Modification-Detector/wik
 ```
 
 ### Examples:
-#### Standard Operation:
+#### Basic Operation:
 1.  `filemoddetect /home/user/foo`  
     Creates md5checksums of each content in /home/user/foo folder to current working directory.
 
@@ -35,7 +35,7 @@ Return to [main page](https://github.com/SohamSPB/File-Modification-Detector/wik
     Creates md5checksums of each content in /home/user/foo folder to current working directory excluding content in /home/user/foo/bar.
 
 1.  `filemoddetect /home/user/foo -l`  
-    Perform same standard operation but this time logging is disabled.
+    Perform same basic operation but this time logging is disabled.
 
 
 Return to [main page](https://github.com/SohamSPB/File-Modification-Detector/wiki)
