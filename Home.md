@@ -1,6 +1,4 @@
-## Welcome to the File-Modification-Detector wiki!
-
-# File-Modification-Detector
+# Welcome to the File-Modification-Detector wiki!
 
 ## Installation
 - Directly excecute script in terminal in folder you want to monitor
@@ -11,7 +9,7 @@
 - Do not compare large md5sums text files(currently working on it)
 - Rename function renames batch files (beta)  
 	**(Always backup before performing this operation**  
-	**Use proper syntax)**
+	**Use proper [syntax](syntax))**
 
 ## Options/Functions
 1. Generates list of md5sums
